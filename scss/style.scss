@@ -1,0 +1,326 @@
+/*# sourceMappingURL=style.css.map */
+
+/*# general */
+
+$font-family: "Poppins", sans-serif;
+$background-color: #faf8f5;
+$background-color1: #a9d6cb;
+$blue: #264065;
+$grey: #909090;
+html {
+  width: 1920px;
+}
+
+div.container {
+  padding-left: 16px;
+  padding-right: 16px;
+  position: relative;
+}
+body {
+  font-family: $font-family;
+  background-color: $background-color;
+  color: $blue;
+  position: relative;
+  padding-left: 100px;
+}
+
+/*# Header*/
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0px 0px 53px;
+  align-items: center;
+  height: 120px;
+}
+header figcaption {
+  display: none;
+}
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  height: 120px;
+}
+header nav ul {
+  margin: 0;
+  padding: 0px 0px;
+  list-style: none;
+  display: flex;
+  gap: 56px;
+  height: 27px;
+  font-weight: 20px;
+}
+
+header nav ul li a {
+  color: #424241;
+  text-decoration: none;
+  font-size: 20px;
+}
+aside {
+  display: flex;
+  align-content: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding-right: 63px;
+}
+
+aside div.imag-aside {
+  display: flex;
+  padding: 25px;
+  gap: 24px;
+  margin-right: 25px;
+  margin-left: 10px;
+}
+aside button.btn {
+  background-color: $background-color1;
+  border: none;
+  text-decoration: underline;
+  margin-right: 20px;
+  margin-left: 0px;
+  padding-right: 0px;
+  font-size: 18px;
+  width: 70px;
+}
+/*# Fondo*/
+
+div.fondo {
+  position: absolute;
+  width: 520px;
+  height: 820px;
+  background-color: #a9d6cb;
+  background-image: url(../img/Vector.svg);
+  background-repeat: no-repeat;
+  background-position: -40px 130px;
+  background-size: 90%;
+  right: 0;
+  z-index: -1;
+}
+img.hero-img {
+  position: absolute;
+  top: 120px;
+  right: 110px;
+  z-index: -1;
+  width: 48%;
+}
+
+/*# Hero*/
+
+section.hero {
+  display: flex;
+  flex-direction: row;
+
+  width: auto;
+  padding: 0px 0px 0px 33px;
+}
+
+div.hero_title {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0;
+  min-width: 800px;
+  height: 800px;
+  left: 100px;
+  margin: 0px 10px;
+}
+
+.hero h1 {
+  display: flex;
+  text-align: start;
+  font-family: "$font-family", sans-serif;
+  font-size: 75px;
+  line-height: 75px;
+  font-weight: 900;
+  margin-bottom: 10px;
+  margin-top: 80px;
+  width: 55%;
+}
+.hero p {
+  display: flex;
+  text-align: start;
+  font-family: "$font-family", sans-serif;
+  font-size: 30px;
+  line-height: 50px;
+  font-style: regular;
+  padding: 0px 0px;
+  margin-bottom: 0 0px;
+  color: $grey;
+  width: 55%;
+}
+
+div .hero_button {
+  display: flex;
+  gap: 22px;
+  padding: 20px 0px;
+  height: 60px;
+  font-size: 20px;
+}
+div .hero_button img {
+  height: 60px;
+  width: 240px;
+  object-fit: cover;
+  padding: 15px 40px;
+}
+button.btnoscuro {
+  display: flex;
+  padding: 35px 60px;
+  height: 40px;
+  color: white;
+  background-color: #264065;
+  align-items: center;
+  align-self: center;
+  border-radius: 50px;
+  font-size: 18px;
+}
+
+/*# Testimonios*/
+
+.testimony article {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  background-color: $background-color;
+  margin-bottom: 10px;
+}
+
+div.item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background-color: $background-color;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+div.testimony article p {
+  width: 280px;
+  height: auto;
+  font-size: 16px;
+  padding-top: 0px;
+  margin: 10px;
+  color: #000000;
+}
+
+div.testimony article img {
+  margin-top: 10px;
+}
+div.testimony article.testimony1 {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.5);
+  right: 15px;
+  top: 440px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+div.testimony article.testimony2 {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.5);
+  right: 100px;
+  top: 750px;
+  border-radius: 10px;
+  width: 320px;
+}
+
+/*# Categories, items */
+
+div.item {
+  display: flex;
+  position: absolute;
+  left: 200px;
+  top: 750px;
+  gap: 100px;
+  font-size: 22px;
+  width: 600px;
+  height: 220px;
+  text-align: center;
+  color: #909090;
+}
+div.item h3 {
+  font-size: 36px;
+  text-align: center;
+  margin: 18px 0px 0px;
+  color: #264065;
+  font-weight: 500;
+}
+div.item p {
+  width: 170px;
+}
+
+/*# Hovers */
+
+header nav ul li a:hover {
+  background-color: $blue;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+aside div img:hover {
+  transform: rotate(20deg);
+}
+aside button:hover {
+  transform: scale(1.3);
+}
+div.item div:hover {
+  transform: translateY(-10px);
+}
+div.hero_button button:hover {
+  background-color: $background-color1;
+  color: $blue;
+}
+div.hero_button img:hover {
+  transform: scale(1.1);
+}
+div.testimony article:hover {
+  transform: translatex(-10px);
+}
+.flecha {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 5px solid $blue;
+  margin-left: 6px;
+  transition: transform 0.2s;
+}
+
+/* Gira la flecha al hacer hover */
+.tiene-submenu:hover .flecha {
+  transform: rotate(180deg);
+}
+.menu-principal ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+.menu-principal li {
+  position: relative;
+}
+/* Submenú oculto por defecto */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: $background-color;
+  min-width: 200px;
+  z-index: 10;
+  visibility: hidden;
+}
+.submenu li a {
+  padding: 10px 0px;
+}
+
+/* Se muestra al hacer hover */
+.tiene-submenu:hover > .submenu {
+  display: block;
+  margin: 10px;
+  visibility: visible;
+}
+.tiene-submenu:hover ul.submenu li {
+  display: block;
+  margin-bottom: 20px;
+  visibility: visible;
+}
